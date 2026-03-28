@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #121212;
+  color: #FFFFFF;
+}
+
+.header {
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 2em;
+  background-color: #1E1E1E;
+}
+
+.card {
+  flex: 0 1 calc(33.333% - 20px);
+  margin: 10px;
+  padding: 20px;
+  background-color: #1E1E1E;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #1E1E1E;
+}
+
+@media screen and (max-width: 768px) {
+  .card {
+    flex: 0 1 calc(50% - 20px);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .card {
+    flex: 0 1 100%;
+  }
+}
