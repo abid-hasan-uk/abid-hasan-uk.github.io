@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Abid Hasan</title>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#0E3A36"/>
+  <path fill="#FAF8F4" fill-rule="evenodd" d="M36 192 L70 64 L94 64 L128 192 L105 192 L97 160 L67 160 L59 192 Z M72 140 L92 140 L82 98 Z"/>
+  <path fill="#D97706" d="M144 64 L166 64 L166 117 L198 117 L198 64 L220 64 L220 192 L198 192 L198 139 L166 139 L166 192 L144 192 Z"/>
+</svg>
