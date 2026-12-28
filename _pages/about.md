@@ -300,8 +300,8 @@ latest_posts:
   </div>
   <div class="ah-hero-media">
     <figure>
-      <img src="/assets/img/hero-editorial.jpg" alt="Sunlit timber-and-glass sustainable civic building framed by mature oak trees and limestone paving" loading="eager" fetchpriority="high" />
-      <figcaption class="ah-hero-caption">Accountable governance connects institutional pledges to tangible protection on the ground.</figcaption>
+      <img src="/assets/img/hero-wills-memorial.jpg" alt="Golden-hour view inspired by Bristol's Wills Memorial Building rising above lush green parkland" loading="eager" fetchpriority="high" />
+      <figcaption class="ah-hero-caption">Bristol, United Kingdom: connecting sustainability governance to public life.</figcaption>
     </figure>
   </div>
 </div>
