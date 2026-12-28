@@ -1,19 +1,11 @@
 ---
 layout: page
 title: HSBC, OVO Energy & Burges Salmon Briefs
-description: Live MSc consulting evaluations across financial services, retail energy, and UK commercial law.
-img: assets/img/proj-esg-briefs.jpg
-alt: UK coastal wind turbines and hillside solar array in soft morning light
+description: Live MSc Consulting Briefs · UK
 importance: 2
 category: research-esg
 related_publications: false
 ---
-
-<div class="row mb-4">
-  <div class="col-12">
-    {% include figure.liquid loading="eager" path="assets/img/proj-esg-briefs.jpg" title="UK Clean Energy & Sustainable Finance Transition" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
 
 During my postgraduate work at Bristol, I worked on live sustainability evaluations for three organisations facing distinct UK regulatory and customer pressures:
 

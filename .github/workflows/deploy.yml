@@ -103,37 +103,36 @@ jobs:
           purgecss -c purgecss.config.js
           cat << 'EOF' >> _site/assets/css/main.css
           :root {
-            --global-bg-color: #faf8f4 !important;
-            --global-code-bg-color: #f1ede4 !important;
+            --global-bg-color: #ffffff !important;
+            --global-code-bg-color: #f4f4f5 !important;
             --global-card-bg-color: #ffffff !important;
-            --global-text-color: #16211f !important;
-            --global-text-color-light: #4b5e5a !important;
-            --global-theme-color: #0e4a44 !important;
-            --global-hover-color: #9a3412 !important;
-            --global-divider-color: #e4dfd5 !important;
-            --global-footer-bg-color: #0e3a36 !important;
-            --global-footer-text-color: #d6e4e1 !important;
-            --global-footer-link-color: #fbbf24 !important;
+            --global-text-color: #18181b !important;
+            --global-text-color-light: #52525b !important;
+            --global-theme-color: #0f4c45 !important;
+            --global-hover-color: #0a3530 !important;
+            --global-divider-color: #e4e4e7 !important;
+            --global-footer-bg-color: #ffffff !important;
+            --global-footer-text-color: #52525b !important;
+            --global-footer-link-color: #0f4c45 !important;
           }
           html[data-theme="dark"] {
-            --global-bg-color: #0b1615 !important;
-            --global-code-bg-color: #132523 !important;
-            --global-card-bg-color: #112220 !important;
-            --global-text-color: #eef4f2 !important;
-            --global-text-color-light: #9fb3ae !important;
-            --global-theme-color: #2dd4bf !important;
-            --global-hover-color: #fbbf24 !important;
-            --global-divider-color: #1f3532 !important;
-            --global-footer-bg-color: #071211 !important;
-            --global-footer-text-color: #b7cbc7 !important;
-            --global-footer-link-color: #fbbf24 !important;
+            --global-bg-color: #111111 !important;
+            --global-code-bg-color: #1c1c1e !important;
+            --global-card-bg-color: #111111 !important;
+            --global-text-color: #ededed !important;
+            --global-text-color-light: #a1a1aa !important;
+            --global-theme-color: #5eead4 !important;
+            --global-hover-color: #99f6e4 !important;
+            --global-divider-color: #27272a !important;
+            --global-footer-bg-color: #111111 !important;
+            --global-footer-text-color: #a1a1aa !important;
+            --global-footer-link-color: #5eead4 !important;
           }
-          body { background-color: var(--global-bg-color); color: var(--global-text-color); }
+          body { background-color: var(--global-bg-color); color: var(--global-text-color); font-size: 16px; line-height: 1.72; }
           h1, h2, .post-title, .navbar-brand { font-family: "Roboto Slab", Georgia, serif; }
-          .navbar { background-color: rgba(250, 248, 244, 0.94) !important; backdrop-filter: blur(10px); border-bottom: 1px solid var(--global-divider-color); }
-          html[data-theme="dark"] .navbar { background-color: rgba(11, 22, 21, 0.94) !important; }
-          a:focus-visible, button:focus-visible { outline: 2px solid var(--global-hover-color); outline-offset: 2px; border-radius: 3px; }
-          .card { border: 1px solid var(--global-divider-color) !important; box-shadow: 0 2px 10px rgba(14, 58, 54, 0.05) !important; }
+          .navbar { background-color: var(--global-bg-color) !important; border-bottom: 1px solid var(--global-divider-color); box-shadow: none !important; }
+          footer { border-top: 1px solid var(--global-divider-color); }
+          a:focus-visible, button:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
           EOF
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'

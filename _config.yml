@@ -102,7 +102,7 @@ posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 940px
+max_width: 800px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -111,7 +111,7 @@ max_width: 940px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: /assets/img/hero-wills-memorial.jpg # Site-wide Open Graph preview image
+og_image: # Add a real personal photo when ready
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -429,7 +429,7 @@ external_links:
 # MAKE SURE imagemagick is installed and on your PATH before enabling imagemagick. In a terminal, run:
 #   convert -version
 imagemagick:
-  enabled: true # generates responsive WebP variants for editorial photos
+  enabled: false # enable when adding real personal photographs
   widths:
     - 480
     - 800

@@ -1,19 +1,11 @@
 ---
 layout: page
 title: UK Safeguarding, Mediation & EHS
-description: Workplace safety governance with Mitie, safeguarding across nine Bristol schools, and NOSN postgraduate mediation.
-img: assets/img/proj-ehs-bristol.jpg
-alt: Sunlit Bristol waterfront walkway and green park beside historic British civic buildings
+description: Bristol, UK · 2024–Present
 importance: 4
 category: operations-governance
 related_publications: false
 ---
-
-<div class="row mb-4">
-  <div class="col-12">
-    {% include figure.liquid loading="eager" path="assets/img/proj-ehs-bristol.jpg" title="Civic Wellbeing, Safeguarding & EHS Practice in Bristol" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
 
 Since moving to Bristol in 2024, my day-to-day work has focused on compliance, safeguarding, and dispute resolution across education and commercial environments.
 

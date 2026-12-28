@@ -1,19 +1,11 @@
 ---
 layout: page
 title: Operations & Public Health Controls
-description: Six years managing five centres, digital reporting, budget discipline, and 10,000+ COVID-19 vaccinations in Bihar.
-img: assets/img/proj-human-dev.jpg
-alt: Sunlit terracotta brick community learning courtyard in northern India shaded by neem trees
+description: Bihar, India · 2018–2024
 importance: 3
 category: operations-governance
 related_publications: false
 ---
-
-<div class="row mb-4">
-  <div class="col-12">
-    {% include figure.liquid loading="eager" path="assets/img/proj-human-dev.jpg" title="Community Education & Public Health Delivery in Bihar" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
 
 From 2018 to 2024, I worked as Assistant Manager for community education and public-health programmes in Bihar, overseeing twenty-five staff across five regional centres.
 
