@@ -2,12 +2,11 @@ cv:
   name: Abid Hasan
   label: Sustainability Governance, Human Rights & Operations
   email: abidbihar@gmail.com
-  location: Bristol, United Kingdom
+  location: Bristol, UK
   summary: >
-    EHS Supervisor at Mitie (Bristol) and former Assistant Manager with six years leading
-    multi-site operations, compliance controls, and statutory audit trails across 25+ staff.
-    University of Bristol MSc Management (CSR & Sustainability, Merit) graduate with an Oxford
-    Saïd Executive Certificate in AI & Digital Transformation and BCA (Distinction, SQL).
+    Environment, Health and Safety Supervisor at Mitie in Bristol and University of Bristol MSc
+    Management (CSR & Sustainability, Merit) graduate with six years leading multi-site social
+    and public-health operations.
 
   social_networks:
     - network: LinkedIn
@@ -26,10 +25,10 @@ cv:
         highlights:
           - Audited 12 years (2013-2024) of CSR reports and DEIB disclosures across five technology firms (TCS, Infosys, Wipro, Cisco India, Google India) under Prof. Hinrich Voss.
           - Delivered live strategic ESG consulting evaluations for HSBC Bank (London), OVO Energy (Bristol), and Burges Salmon.
-          - Recipient of the University of Bristol Business School Success Award (Feb 2026), Bristol PLUS Award (ID 20233996, Jun 2026), and Business School Scholarship.
+          - Recipient of the University of Bristol Business School Success Award, Bristol PLUS Award, and Business School Scholarship.
 
       - institution: Saïd Business School, University of Oxford
-        location: Oxford, United Kingdom
+        location: Oxford, UK
         area: AI and Digital Transformation
         studyType: Executive Certificate
         start_date: 2024
@@ -42,7 +41,7 @@ cv:
         start_date: 2024-02
         end_date: 2025-02
         highlights:
-          - Focused on Theory of Change, Society and Governance, Systems Thinking, and Advanced Research Methodology.
+          - Focused on Theory of Change, Society and Governance, Systems Thinking, and Research Methodology.
 
       - institution: Chanakya National Law University (CNLU)
         location: Patna, India (Hybrid)
@@ -68,24 +67,21 @@ cv:
           - Awarded fully funded CSR scholarship by SJVN Ltd.
 
     Experience:
-      - company: Mitie (Sainsbury's Contract)
-        position: Environment, Health & Safety (EHS) Supervisor / Security Officer
+      - company: Mitie
+        position: Environment, Health & Safety (EHS) Supervisor
         location: Bristol, UK
         start_date: 2026-05
         end_date: present
         highlights:
-          - Maintained 100% SLA compliance through dynamic risk assessments, physical site safety inspections, and Assignment Instructions enforcement.
-          - Managed retail crime tracking and evidential audit logs via Auror, Microsoft Teams, and Body-Worn Video (BWV).
-          - Handled front-line conflict de-escalation and Officer Welfare checks with zero safety escalations.
+          - Oversee workplace safety inspections, dynamic risk assessments, and statutory compliance at 100% SLA adherence.
 
-      - company: Monarch Education / Affinity Education
+      - company: Monarch Education & Bristol Schools
         position: Behaviour & Safeguarding Support Worker
         location: Bristol, UK
         start_date: 2024-12
         end_date: present
         highlights:
           - Delivered 1-to-1 crisis intervention and pastoral support across nine Bristol schools, reducing behavioural incidents by 30%.
-          - Maintained 100% compliant statutory safeguarding logs in coordination with Designated Safeguarding Leads (DSLs).
 
       - company: National Overseas Students Network (NOSN)
         position: President / Elected Chair
@@ -93,8 +89,7 @@ cv:
         start_date: 2024
         end_date: 2025
         highlights:
-          - Led representation for 500+ postgraduate students from 30+ countries and delivered 15+ events (200+ average attendance).
-          - Mediated complex housing and welfare disputes with external providers at a 95%+ resolution rate.
+          - Led representation for 500+ postgraduate students from 30+ countries and mediated housing and welfare disputes at a 95%+ resolution rate.
 
       - company: Bismillah Educational Trust (BET) / Kalam Lok
         position: Assistant Manager, Programme Operations & Strategic Delivery
@@ -102,10 +97,8 @@ cv:
         start_date: 2018
         end_date: 2024-09
         highlights:
-          - Directed weekly rostering and operations for 25+ staff across five regional centres, maintaining 100% contracted hour coverage.
-          - Replaced manual paper tracking with structured digital workflows, raising quarterly reporting accuracy by 40% and cutting admin turnaround by 30%.
-          - Managed an annual operational budget of INR 20 Lakhs at 98% utilisation with full government audit readiness.
-          - Reduced absenteeism and turnover by 40% via structured absence tracking and Return-to-Work interviews.
+          - Directed weekly operations for 25+ staff across five regional centres, maintaining 100% contracted service coverage.
+          - Replaced manual paper tracking with structured digital workflows, raising quarterly reporting accuracy by 40%, cutting admin turnaround by 30%, and keeping spending within 2% of plan.
           - Coordinated a district-wide COVID-19 vaccination drive with the Department of Health reaching 10,000+ residents (87% target coverage).
 
     Awards:
@@ -136,15 +129,13 @@ cv:
     Skills:
       - name: ESG, Reporting & Policy Frameworks
         keywords: "UK Modern Slavery Act 2015, UK SRS (S1/S2), GHG Protocol, DESNZ Conversion Factors, PPN 006, Theory of Change, Social Return on Investment (SROI)"
-      - name: Data, Systems & Compliance Tech
-        keywords: "SQL, Advanced Excel, Python (fundamentals), Auror, Body-Worn Video (BWV), Digital Occurrence Books, Dynamic Risk Assessments, Microsoft Teams"
-      - name: Clearances & Right to Work
-        keywords: "Enhanced DBS Cleared, SIA Door Supervisor Licence, SIA CCTV Licence, Full UK Right to Work (Graduate Route Visa to Jan 2028)"
+      - name: Data & Research Systems
+        keywords: "SQL, Advanced Excel, Python fundamentals, longitudinal disclosure analysis, dynamic risk assessment, Microsoft Teams"
 
     Languages:
       - name: English
-        summary: Fluent / Professional
+        summary: Fluent
       - name: Hindi & Bhojpuri
-        summary: Native / Bilingual
+        summary: Native
       - name: Punjabi & Urdu
-        summary: Professional working proficiency
+        summary: Working proficiency

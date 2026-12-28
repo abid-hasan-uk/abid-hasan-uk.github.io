@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded the **Bristol PLUS Award** (Credential ID: `20233996`) by the University of Bristol, following the Business School **Success Award (SSA)** in February 2026.
+Awarded the **Bristol PLUS Award** by the University of Bristol, following the Business School **Success Award (SSA)** in February 2026.
