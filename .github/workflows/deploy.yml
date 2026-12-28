@@ -101,6 +101,12 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+          cat << 'EOF' >> _site/assets/css/main.css
+          :root { --global-theme-color: #0f5257 !important; --global-hover-color: #0b3c40 !important; }
+          html[data-theme="dark"] { --global-theme-color: #2dd4bf !important; --global-hover-color: #5eead4 !important; }
+          .cv ul.card-text { list-style: none !important; padding-left: 0 !important; }
+          .cv ul.card-text > li { list-style: none !important; }
+          EOF
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
