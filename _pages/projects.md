@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Applied research, ESG consulting briefs, and operational work from Bihar and Bristol.
+description: Visual archive of applied research, UK ESG evaluations, public-health operations, and safeguarding work.
 nav: true
 nav_order: 2
 display_categories: [research-esg, operations-governance]
@@ -10,23 +10,19 @@ horizontal: false
 ---
 
 <style>
-  :root {
-    --global-theme-color: #0f5257;
-    --global-hover-color: #0b3c40;
-  }
-  html[data-theme="dark"] {
-    --global-theme-color: #2dd4bf;
-    --global-hover-color: #5eead4;
-  }
   .projects h2.category {
     color: var(--global-text-color) !important;
     border-bottom: 1px solid var(--global-divider-color);
     text-align: left !important;
     padding-top: 0.5rem;
-    padding-bottom: 0.4rem;
-    margin-bottom: 1.25rem;
-    font-size: 1.25rem;
+    padding-bottom: 0.45rem;
+    margin-bottom: 1.4rem;
+    font-size: 1.3rem;
     font-weight: 600;
+  }
+  .projects .card img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
   }
 </style>
 
@@ -34,7 +30,7 @@ horizontal: false
 {% if site.enable_project_categories and page.display_categories %}
   {% for category in page.display_categories %}
   <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{% if category == "research-esg" %}ESG &amp; Human Rights Research{% else %}Operations, Safeguarding &amp; EHS{% endif %}</h2>
+    <h2 class="category">{% if category == "research-esg" %}ESG &amp; Human Rights Research{% else %}Human Development, Safeguarding &amp; EHS{% endif %}</h2>
   </a>
   {% assign categorized_projects = site.projects | where: "category", category %}
   {% assign sorted_projects = categorized_projects | sort: "importance" %}

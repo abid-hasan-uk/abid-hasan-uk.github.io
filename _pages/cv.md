@@ -8,14 +8,6 @@ description: Background across sustainability governance, public health operatio
 ---
 
 <style>
-  :root {
-    --global-theme-color: #0f5257;
-    --global-hover-color: #0b3c40;
-  }
-  html[data-theme="dark"] {
-    --global-theme-color: #2dd4bf;
-    --global-hover-color: #5eead4;
-  }
   .cv-nav {
     display: flex;
     flex-wrap: wrap;
@@ -23,23 +15,26 @@ description: Background across sustainability governance, public health operatio
     padding: 12px 0 18px;
     margin-bottom: 28px;
     border-bottom: 1px solid var(--global-divider-color);
-    font-size: 0.9rem;
+    font-size: 0.92rem;
   }
   .cv-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--global-text-color-light);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 600;
   }
   .cv-nav a:hover {
-    color: var(--global-theme-color);
+    color: var(--global-hover-color);
     text-decoration: underline;
   }
   .cv-section {
     margin-bottom: 38px;
   }
   .cv-section h2 {
-    font-size: 1.15rem;
-    font-weight: 700;
+    font-size: 1.2rem;
+    font-weight: 600;
     letter-spacing: -0.01em;
     color: var(--global-text-color);
     padding-bottom: 8px;

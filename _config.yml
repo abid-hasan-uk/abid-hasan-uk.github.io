@@ -15,8 +15,8 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: sustainability governance, ESG reporting, human rights disclosures, modern slavery, EHS compliance, CSR, University of Bristol, Oxford Said
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 🌿 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
-apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
+icon: ah-mark.png # custom geometric monogram favicon
+apple_touch_icon: ah-mark.png # 192x192 monogram icon for iOS bookmarks
 
 url: https://abid-hasan-uk.github.io # the base hostname & protocol for your site
 baseurl: "" # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -102,16 +102,16 @@ posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 860px
+max_width: 940px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/hero-editorial.jpg # Site-wide Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -429,7 +429,7 @@ external_links:
 # MAKE SURE imagemagick is installed and on your PATH before enabling imagemagick. In a terminal, run:
 #   convert -version
 imagemagick:
-  enabled: false # enable when adding local photos in assets/img/
+  enabled: true # generates responsive WebP variants for editorial photos
   widths:
     - 480
     - 800
