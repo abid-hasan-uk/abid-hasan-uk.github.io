@@ -136,43 +136,47 @@ latest_posts:
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 14px 10px;
-    background: var(--global-card-bg-color);
+    justify-content: space-between;
+    gap: 8px;
+    padding: 16px 12px 12px;
+    background: #ffffff;
     border: 1px solid var(--global-divider-color);
-    border-radius: 8px;
-    color: var(--global-theme-color);
-    min-height: 76px;
-    transition: border-color 0.15s ease, transform 0.15s ease;
+    border-radius: 10px;
+    min-height: 112px;
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
   }
   .ah-logo-tile:hover {
-    border-color: var(--global-hover-color);
-    transform: translateY(-1px);
+    border-color: var(--global-theme-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(14, 58, 54, 0.08);
   }
-  .ah-logo-tile svg {
-    width: 22px;
-    height: 22px;
-    stroke: currentColor;
-    fill: none;
-    stroke-width: 1.7;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    flex-shrink: 0;
+  .ah-logo-img-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    width: 100%;
+  }
+  .ah-logo-img-wrap img {
+    max-height: 48px;
+    max-width: 136px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
   }
   .ah-logo-title {
-    font-family: "Roboto Slab", Georgia, serif;
-    font-size: 0.82rem;
-    font-weight: 600;
-    line-height: 1.25;
-    color: var(--global-text-color);
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #16211f;
     text-align: center;
   }
   .ah-logo-meta {
-    font-size: 0.68rem;
+    font-size: 0.66rem;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--global-text-color-light);
+    color: #4b5e5a;
   }
   /* Signature Pillars */
   .ah-pillars {
@@ -314,66 +318,54 @@ In the UK, I completed a master's in Management (CSR &amp; Sustainability) at th
 
   <div class="ah-logo-grid">
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6-9 6-9-6z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
-      <div class="ah-logo-title">University of Bristol</div>
-      <div class="ah-logo-meta">MSc &middot; Merit</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/bristol.svg" alt="University of Bristol coat of arms" loading="lazy" /></div>
+      <div><div class="ah-logo-title">University of Bristol</div><div class="ah-logo-meta">MSc &middot; Merit</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M5 20V9l7-4 7 4v11"/><path d="M9 20v-6h6v6"/></svg>
-      <div class="ah-logo-title">Oxford Sa&iuml;d</div>
-      <div class="ah-logo-meta">Executive AI</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/oxford.svg" alt="University of Oxford coat of arms" loading="lazy" /></div>
+      <div><div class="ah-logo-title">Oxford Sa&iuml;d</div><div class="ah-logo-meta">Executive AI</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-      <div class="ah-logo-title">United Nations</div>
-      <div class="ah-logo-meta">SDGs Youth Rep</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/un.svg" alt="United Nations emblem" loading="lazy" /></div>
+      <div><div class="ah-logo-title">United Nations</div><div class="ah-logo-meta">SDGs Youth Rep</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 16.4l-5.2 2.8 1-5.9-4.3-4.1 5.9-.9L12 3z"/></svg>
-      <div class="ah-logo-title">U.S. Embassy &middot; YLESA</div>
-      <div class="ah-logo-meta">National Fellow</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/us-state.svg" alt="U.S. Department of State seal" loading="lazy" /></div>
+      <div><div class="ah-logo-title">U.S. Embassy &middot; YLESA</div><div class="ah-logo-meta">National Fellow</div></div>
     </div>
 
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17c2.5-6 5.5-9 8-9s5.5 3 8 9"/><path d="M2 17h20M12 5v3"/></svg>
-      <div class="ah-logo-title">Caux Scholars</div>
-      <div class="ah-logo-meta">IofC USA</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/iofc.png" alt="Initiatives of Change logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">Caux Scholars</div><div class="ah-logo-meta">IofC USA</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-2-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-4 8-8 10z"/></svg>
-      <div class="ah-logo-title">KAICIID</div>
-      <div class="ah-logo-meta">Dialogue Fellow</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/kaiciid.svg" alt="KAICIID International Dialogue Centre logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">KAICIID</div><div class="ah-logo-meta">Dialogue Fellow</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
-      <div class="ah-logo-title">SPJIMR</div>
-      <div class="ah-logo-meta">PGPDM</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/spjimr.png" alt="SPJIMR logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">SPJIMR</div><div class="ah-logo-meta">PGPDM</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8h14M6 8l-2 6h4l-2-6zM18 8l-2 6h4l-2-6z"/></svg>
-      <div class="ah-logo-title">CNLU Patna</div>
-      <div class="ah-logo-meta">CSR &amp; Law</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/cnlu.png" alt="Chanakya National Law University logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">CNLU Patna</div><div class="ah-logo-meta">CSR &amp; Law</div></div>
     </div>
 
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l8-8 8 8-8 8-8-8z"/></svg>
-      <div class="ah-logo-title">HSBC Bank</div>
-      <div class="ah-logo-meta">ESG Brief</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/hsbc.svg" alt="HSBC logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">HSBC Bank</div><div class="ah-logo-meta">ESG Brief</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
-      <div class="ah-logo-title">OVO Energy</div>
-      <div class="ah-logo-meta">ESG Brief</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/ovo.svg" alt="OVO Energy logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">OVO Energy</div><div class="ah-logo-meta">ESG Brief</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V7l8-4z"/></svg>
-      <div class="ah-logo-title">Burges Salmon</div>
-      <div class="ah-logo-meta">ESG Brief</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/burges-salmon.svg" alt="Burges Salmon logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">Burges Salmon</div><div class="ah-logo-meta">ESG Brief</div></div>
     </div>
     <div class="ah-logo-tile">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
-      <div class="ah-logo-title">Mitie</div>
-      <div class="ah-logo-meta">EHS Supervisor</div>
+      <div class="ah-logo-img-wrap"><img src="/assets/img/logos/mitie.svg" alt="Mitie logo" loading="lazy" /></div>
+      <div><div class="ah-logo-title">Mitie</div><div class="ah-logo-meta">EHS Supervisor</div></div>
     </div>
   </div>
 </section>
