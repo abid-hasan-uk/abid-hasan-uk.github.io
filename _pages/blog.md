@@ -16,6 +16,17 @@ pagination:
     after: 3
 ---
 
+<style>
+  :root {
+    --global-theme-color: #0f5257;
+    --global-hover-color: #0b3c40;
+  }
+  html[data-theme="dark"] {
+    --global-theme-color: #2dd4bf;
+    --global-hover-color: #5eead4;
+  }
+</style>
+
 <div class="post">
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
