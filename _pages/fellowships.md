@@ -74,13 +74,14 @@ Before moving to Bristol for postgraduate research in corporate sustainability, 
     <div class="fl-host">U.S. Embassy India &amp; LEAD India</div>
   </div>
   <div>
-    <h2>YLESA: Youth Leadership Engagement for Social Action</h2>
+    <h2>YLESA: Youth Leadership and Engagement for Social Action</h2>
     <p>
-      Selected among 75 youth leaders across India for a year-long multidisciplinary fellowship delivered by LEAD India in partnership with the U.S. Embassy in India. The cohort focused on public leadership, grassroots social action, policy analysis, and building accountable civic initiatives in underserved regions.
+      Selected among 90 youth leaders (ages 19&ndash;25) across India for a year-long experiential fellowship delivered by LEAD India in collaboration with thematic experts and the U.S. Embassy in India during the COVID-19 pandemic. Across 100+ sessions on systems thinking, design thinking, adaptive leadership, stakeholder engagement, and project budgeting, fellows designed and delivered 14 community action projects showcased before LEAD India and U.S. Embassy officials.
     </p>
     <p>
-      Participating in YLESA helped sharpen how I translated local realities in Bihar into structured programme design, stakeholder dialogue, and measurable community outcomes.
+      Participating in YLESA sharpened how I translated local challenges in Bihar into structured programme design, online monitoring, and measurable community outcomes.
     </p>
+    <a href="https://www.leadindia.org/youth-network/" target="_blank" rel="noopener">View profile on LEAD India Youth Network &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://www.leadindia.org/ylesa/" target="_blank" rel="noopener">Official YLESA programme &rarr;</a>
   </div>
 </article>
 

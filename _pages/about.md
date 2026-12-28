@@ -379,7 +379,7 @@ In the UK, I completed a master's in Management (CSR &amp; Sustainability) at th
     <div class="ah-fellow-item">
       <div class="ah-fellow-year">2021&ndash;2022 &middot; U.S. Embassy India &amp; LEAD India</div>
       <h3>YLESA Fellow</h3>
-      <p>Selected among 75 national youth leaders for an intensive one-year programme connecting civic policy, ethics, and local social action across India.</p>
+      <p>Selected among 90 youth leaders across 100+ sessions on systems thinking, adaptive leadership, and community action projects showcased to U.S. Embassy officials.</p>
     </div>
     <div class="ah-fellow-item">
       <div class="ah-fellow-year">2022&ndash;2024 &middot; Initiatives of Change USA</div>
