@@ -3,7 +3,7 @@ layout: page
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 3
+nav_order: 4
 description: Background across sustainability governance, public health operations, and academic research.
 ---
 
@@ -175,7 +175,7 @@ description: Background across sustainability governance, public health operatio
     </div>
     <div>
       <div class="cv-role">Assistant Manager, Programme Operations &amp; Strategic Delivery</div>
-      <div class="cv-org">Bismillah Educational Trust / Kalam Lok</div>
+      <div class="cv-org">Community Education &amp; Public Health Programmes</div>
       <ul class="cv-bullets">
         <li>Directed operations and weekly scheduling for 25+ staff across five regional centres, maintaining full service coverage.</li>
         <li>Replaced paper registers with structured digital workflows, lifting quarterly reporting accuracy by 40%, cutting admin turnaround by 30%, and keeping annual spending within 2% of plan.</li>

@@ -15,7 +15,7 @@ related_publications: false
   </div>
 </div>
 
-From 2018 to 2024, I worked as Assistant Manager for programme operations at Bismillah Educational Trust (Kalam Lok) in Bihar, overseeing twenty-five staff across five regional centres.
+From 2018 to 2024, I worked as Assistant Manager for community education and public-health programmes in Bihar, overseeing twenty-five staff across five regional centres.
 
 When I started, attendance, leave, and programme expenses were tracked mostly on paper, which slowed down quarterly reviews and created gaps before audits. I replaced those paper registers with structured digital workflows and clearer absence tracking. Over time, quarterly reporting accuracy rose by 40%, administrative turnaround fell by 30%, absenteeism dropped by 40%, and annual spending stayed within 2% of plan while covering 100% of contracted hours.
 
